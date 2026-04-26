@@ -256,8 +256,6 @@ The detectors are scenario-specific. The framework is not.
 
 - **Notebook (Colab T4, end-to-end in <60min):** [`role_drift_demo.ipynb`](./role_drift_demo.ipynb)
 - **Live demo:** [GeniusPlums/role-drift-demo](https://huggingface.co/spaces/GeniusPlums/role-drift-demo)
-- **GitHub repo:** TODO_LINK
-- **Demo video:** TODO_LINK
 
 If you ship voice agents and have your own drift cases, the
 `INSTRUCTION_RULES` table in Cell 7 is the place to add them. The rest of the
