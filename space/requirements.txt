@@ -1,0 +1,8 @@
+gradio==5.6.0
+torch==2.4.1
+transformers==4.46.2
+accelerate==1.1.1
+sentence-transformers==3.2.1
+langdetect==1.0.9
+numpy==1.26.4
+pandas==2.2.3
